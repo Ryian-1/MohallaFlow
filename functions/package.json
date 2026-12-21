@@ -16,8 +16,8 @@
     "test:notification-scalar-migration-emulator": "node --test test/notification-scalar-migration.emulator.test.js"
   },
   "dependencies": {
-    "firebase-admin": "14.5.0",
-    "firebase-functions": "7.4.0"
+    "firebase-admin": "14.7.0",
+    "firebase-functions": "7.4.1"
   },
   "overrides": {
     "fast-xml-parser": "5.12.0"
